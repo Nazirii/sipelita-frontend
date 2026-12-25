@@ -1,6 +1,6 @@
 # SIPELITA Frontend
 
-Web interface for a Ministry of Environment (Indonesia) system where regional environment offices submit environmental performance reports, and the ministry data center reviews, scores, and ranks them.
+Web interface for a Kementerian Lingkungan Hidup (Indonesia) system where regional environment offices submit environmental performance reports, and the ministry data center reviews, scores, and ranks them.
 
 **Backend:** [sipelita-backend](https://github.com/Nazirii/sipelita-backend)
 **Team:** [Avin1731](https://github.com/Avin1731) built the first version of the frontend. I continued it, mainly the data center and regional office dashboards, and connected it to the API.
